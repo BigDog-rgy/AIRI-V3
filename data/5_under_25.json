@@ -1,0 +1,7 @@
+[
+  { "rank": 1, "company_name": "UiPath", "ticker": "PATH", "market_cap_usd": 10000000000 },
+  { "rank": 2, "company_name": "C3.ai", "ticker": "AI", "market_cap_usd": 4000000000 },
+  { "rank": 3, "company_name": "SoundHound AI", "ticker": "SOUN", "market_cap_usd": 2000000000 },
+  { "rank": 4, "company_name": "BigBear.ai", "ticker": "BBAI", "market_cap_usd": 800000000 },
+  { "rank": 5, "company_name": "Samsara", "ticker": "IOT", "market_cap_usd": 16000000000 }
+]

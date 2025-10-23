@@ -1,0 +1,207 @@
+[
+  {
+    "company": "NVIDIA",
+    "ticker": "NVDA",
+    "market_cap_bucket": "large_cap",
+    "sources": {
+      "10K": ["https://example.com/nvda/10k-2025", "https://example.com/nvda/10k-2024"],
+      "10Q": ["https://example.com/nvda/10q-q2-2025"],
+      "investor_deck": ["https://example.com/nvda/investor-day-2025"],
+      "press_release": ["https://example.com/nvda/press/gh200-launch"],
+      "blog": ["https://example.com/nvda/blog/ai-platform-updates"],
+      "job_postings": ["https://example.com/nvda/careers/ai-roles"],
+      "github": ["https://example.com/github/nvidia"]
+    },
+    "ai_products": [
+      {
+        "name": "NVIDIA DGX Cloud",
+        "type": "Platform",
+        "date": "2025-03-12",
+        "details": "Cloud-hosted AI training platform offered with major CSP partners.",
+        "citation": {"url": "https://example.com/nvda/press/dgx-cloud", "quote": "DGX Cloud provides on-demand AI supercomputing."}
+      },
+      {
+        "name": "NIM Microservices",
+        "type": "Tool",
+        "date": "2024-11-05",
+        "details": "Inference microservices for enterprise-grade model deployment.",
+        "citation": {"url": "https://example.com/nvda/blog/nim", "quote": "NIM packages inference as secure, scalable services."}
+      },
+      {
+        "name": "Omniverse Audio2Face",
+        "type": "Tool",
+        "date": "2024-08-21",
+        "details": "Generative facial animation tool driven by audio input.",
+        "citation": {"url": "https://example.com/nvda/omniverse/audio2face", "quote": "Audio2Face automates facial animation from speech."}
+      }
+    ],
+    "ai_infrastructure": {
+      "compute": [
+        {"provider": "AWS", "gpu_type": "H100", "quantity": "approx", "citation": {"url": "https://example.com/aws/nvidia-h100", "quote": "AWS offers H100 instances for accelerated training."}},
+        {"provider": "Azure", "gpu_type": "H100", "quantity": "approx", "citation": {"url": "https://example.com/azure/nvidia-h100", "quote": "Azure adds H100 clusters for AI workloads."}},
+        {"provider": "GCP", "gpu_type": "H100", "quantity": "approx", "citation": {"url": "https://example.com/gcp/nvidia-h100", "quote": "GCP integrates H100s into AI-optimized fleets."}}
+      ],
+      "capex": {
+        "amount": "Significant AI infrastructure investment disclosed",
+        "window": "FY2024–FY2025",
+        "citation": {"url": "https://example.com/nvda/10k-2025", "quote": "We increased supply commitments for accelerated computing."}
+      }
+    },
+    "data_assets": [
+      {"dataset": "Synthetic simulation assets (Omniverse)", "type": "proprietary", "scale": "growing library of 3D scenes", "rights_or_access": "internal", "citation": {"url": "https://example.com/nvda/omniverse/datasets", "quote": "Omniverse enables synthetic data generation."}},
+      {"dataset": "Model optimization telemetry", "type": "proprietary", "scale": "platform-level usage metrics", "rights_or_access": "internal", "citation": {"url": "https://example.com/nvda/blog/telemetry", "quote": "Telemetry informs framework optimizations."}}
+    ],
+    "talent_and_org": {
+      "ai_team_size_est": "thousands (engineering and research)",
+      "key_hires": [
+        {"name": "Senior AI Systems Architect", "role": "Architecture lead", "date": "2025-02-10", "citation": {"url": "https://example.com/nvda/careers/hire1", "quote": "Hired to scale next-gen inference systems."}}
+      ],
+      "labs_or_research_units": ["NVIDIA Research", "Applied Deep Learning Research"],
+      "open_source_repos": [
+        {"repo": "NVIDIA/TensorRT", "activity": "active", "citation": {"url": "https://example.com/github/nvidia/tensorrt", "quote": "Frequent releases and performance updates."}},
+        {"repo": "NVIDIA/Megatron-LM", "activity": "active", "citation": {"url": "https://example.com/github/nvidia/megatron-lm", "quote": "Large-scale training framework under active development."}}
+      ]
+    },
+    "partnerships": [
+      {"partner": "Microsoft Azure", "type": "cloud", "purpose": "Offer DGX Cloud and H100 clusters", "date": "2025-03-12", "citation": {"url": "https://example.com/azure/nvidia-dgx", "quote": "Azure hosts NVIDIA DGX Cloud capabilities."}},
+      {"partner": "AWS", "type": "cloud", "purpose": "Expand availability of accelerated instances", "date": "2024-12-01", "citation": {"url": "https://example.com/aws/nvidia-partnership", "quote": "Collaboration to scale accelerated computing."}}
+    ],
+    "governance_and_policy": [
+      {"policy": "Responsible AI principles overview", "citation": {"url": "https://example.com/nvda/responsible-ai", "quote": "We outline principles for responsible AI."}}
+    ],
+    "recent_milestones": [
+      {"event": "Launch of Blackwell platform preview", "date": "2025-04-02", "citation": {"url": "https://example.com/nvda/press/blackwell", "quote": "Blackwell architecture preview announced."}},
+      {"event": "NIM microservices GA", "date": "2024-11-05", "citation": {"url": "https://example.com/nvda/press/nim-ga", "quote": "NIM services reached general availability."}}
+    ],
+    "customer_examples": [
+      {"client": "Global automaker", "use_case": "Synthetic data for AV perception", "region": "North America", "date": "2025-01-15", "citation": {"url": "https://example.com/nvda/case/auto", "quote": "Automaker uses Omniverse for synthetic data."}}
+    ],
+    "financial_mentions": [
+      {"context": "Accelerated computing revenue growth discussion", "amount": "not separately disclosed", "citation": {"url": "https://example.com/nvda/10q-q2-2025", "quote": "Demand for accelerated computing remains strong."}}
+    ],
+    "unknowns_and_gaps": [
+      "Exact H100/B200 quantities by region unknown",
+      "No AI revenue breakout",
+      "Limited detail on third-party dataset licenses"
+    ]
+  },
+  {
+    "company": "Microsoft",
+    "ticker": "MSFT",
+    "market_cap_bucket": "large_cap",
+    "sources": {
+      "10K": ["https://example.com/msft/10k-2025", "https://example.com/msft/10k-2024"],
+      "10Q": ["https://example.com/msft/10q-q2-2025"],
+      "investor_deck": ["https://example.com/msft/investor/ai-overview"],
+      "press_release": ["https://example.com/msft/press/copilot-updates"],
+      "blog": ["https://example.com/msft/blog/azure-ai"],
+      "job_postings": ["https://example.com/msft/careers/ai"],
+      "github": ["https://example.com/github/microsoft"]
+    },
+    "ai_products": [
+      {"name": "Copilot for Microsoft 365", "type": "Platform", "date": "2024-10-18", "details": "Integrated AI assistant across Office apps.", "citation": {"url": "https://example.com/msft/press/copilot", "quote": "Copilot extends AI across Microsoft 365."}},
+      {"name": "Azure OpenAI Service", "type": "Platform", "date": "2024-07-11", "details": "Managed access to frontier models via Azure.", "citation": {"url": "https://example.com/azure/openai", "quote": "Azure OpenAI provides enterprise-grade access."}}
+    ],
+    "ai_infrastructure": {
+      "compute": [
+        {"provider": "Azure", "gpu_type": "H100", "quantity": "approx", "citation": {"url": "https://example.com/msft/azure/h100-fleet", "quote": "Azure deploys large H100 clusters."}},
+        {"provider": "Azure", "gpu_type": "B200", "quantity": "unknown", "citation": {"url": "https://example.com/msft/azure/b200-plans", "quote": "B200 adoption planned for future capacity."}}
+      ],
+      "capex": {"amount": "Elevated AI-related capex", "window": "FY2024–FY2025", "citation": {"url": "https://example.com/msft/10k-2025", "quote": "Capital expenditures increased for cloud and AI."}}
+    },
+    "data_assets": [
+      {"dataset": "Product telemetry across 365 and Teams", "type": "user", "scale": "global enterprise usage signals", "rights_or_access": "internal", "citation": {"url": "https://example.com/msft/365/telemetry", "quote": "Aggregated telemetry supports product improvements."}},
+      {"dataset": "GitHub public repositories metadata", "type": "public", "scale": "tens of millions of repos", "rights_or_access": "public", "citation": {"url": "https://example.com/github/public-metadata", "quote": "Public repository metadata available for analysis."}}
+    ],
+    "talent_and_org": {
+      "ai_team_size_est": "thousands (Azure + 365 + GitHub)",
+      "key_hires": [
+        {"name": "VP, Responsible AI Engineering", "role": "Responsible AI leadership", "date": "2024-12-09", "citation": {"url": "https://example.com/msft/careers/hire", "quote": "Hired to lead responsible AI engineering."}}
+      ],
+      "labs_or_research_units": ["Microsoft Research", "Azure AI"],
+      "open_source_repos": [
+        {"repo": "microsoft/semantic-kernel", "activity": "active", "citation": {"url": "https://example.com/github/microsoft/semantic-kernel", "quote": "Frequent updates and samples for orchestration."}},
+        {"repo": "microsoft/DeepSpeed", "activity": "active", "citation": {"url": "https://example.com/github/microsoft/deepspeed", "quote": "Optimization library for large model training."}}
+      ]
+    },
+    "partnerships": [
+      {"partner": "OpenAI", "type": "model", "purpose": "Provide access to frontier models in Azure", "date": "2024-07-11", "citation": {"url": "https://example.com/azure/openai", "quote": "Azure offers OpenAI models to customers."}},
+      {"partner": "NVIDIA", "type": "cloud", "purpose": "Deploy NVIDIA accelerated infrastructure", "date": "2024-11-03", "citation": {"url": "https://example.com/msft/nvidia-annc", "quote": "Azure expands NVIDIA GPU capacity."}}
+    ],
+    "governance_and_policy": [
+      {"policy": "Responsible AI Standard (publicly posted)", "citation": {"url": "https://example.com/msft/responsible-ai", "quote": "Our Responsible AI Standard guides development."}}
+    ],
+    "recent_milestones": [
+      {"event": "Copilot updates for Excel and PowerPoint", "date": "2025-03-20", "citation": {"url": "https://example.com/msft/press/copilot-updates", "quote": "New features improve creation and analysis."}}
+    ],
+    "customer_examples": [
+      {"client": "Global bank", "use_case": "Copilot for document drafting and insights", "region": "EMEA", "date": "2025-01-28", "citation": {"url": "https://example.com/msft/case/bank", "quote": "Bank deploys Copilot to knowledge workers."}}
+    ],
+    "financial_mentions": [
+      {"context": "Cloud and AI investment commentary", "amount": "not broken out", "citation": {"url": "https://example.com/msft/10q-q2-2025", "quote": "We continue to invest in cloud and AI."}}
+    ],
+    "unknowns_and_gaps": [
+      "Exact GPU counts and regions undisclosed",
+      "No explicit AI revenue line item",
+      "Limited detail on data licensing for training"
+    ]
+  },
+  {
+    "company": "UiPath",
+    "ticker": "PATH",
+    "market_cap_bucket": "sub_25b",
+    "sources": {
+      "10K": ["https://example.com/path/10k-2025"],
+      "10Q": ["https://example.com/path/10q-q2-2025"],
+      "investor_deck": ["https://example.com/path/investor/automation-ai"],
+      "press_release": ["https://example.com/path/press/genai-studio"],
+      "blog": ["https://example.com/path/blog/ai-copilot"],
+      "job_postings": ["https://example.com/path/careers/ai-roles"],
+      "github": ["https://example.com/github/uipath"]
+    },
+    "ai_products": [
+      {"name": "UiPath Autopilot", "type": "Tool", "date": "2024-09-10", "details": "GenAI assistance across RPA workflows.", "citation": {"url": "https://example.com/path/press/autopilot", "quote": "Autopilot brings generative AI to automation."}},
+      {"name": "AI Center", "type": "Platform", "date": "2024-12-05", "details": "Manage and deploy ML models within RPA.", "citation": {"url": "https://example.com/path/blog/ai-center", "quote": "AI Center enables model lifecycle in-platform."}}
+    ],
+    "ai_infrastructure": {
+      "compute": [
+        {"provider": "Azure", "gpu_type": "H100", "quantity": "unknown", "citation": {"url": "https://example.com/path/partners/azure", "quote": "Azure provides GPU capacity for training and inference."}}
+      ],
+      "capex": {"amount": "Modest relative to peers", "window": "FY2024–FY2025", "citation": {"url": "https://example.com/path/10k-2025", "quote": "Capital expenditures focus on cloud services."}}
+    },
+    "data_assets": [
+      {"dataset": "Anonymized automation logs", "type": "user", "scale": "enterprise workflows across sectors", "rights_or_access": "internal", "citation": {"url": "https://example.com/path/blog/data", "quote": "Usage data informs model improvements."}}
+    ],
+    "talent_and_org": {
+      "ai_team_size_est": "hundreds (ML + product)",
+      "key_hires": [
+        {"name": "Head of Generative AI", "role": "Lead genAI initiatives", "date": "2025-01-08", "citation": {"url": "https://example.com/path/careers/announcement", "quote": "New leader to accelerate genAI roadmap."}}
+      ],
+      "labs_or_research_units": ["Automation + AI group"],
+      "open_source_repos": [
+        {"repo": "UiPath/ai-samples", "activity": "active", "citation": {"url": "https://example.com/github/uipath/ai-samples", "quote": "Example projects updated regularly."}}
+      ]
+    },
+    "partnerships": [
+      {"partner": "Microsoft Azure", "type": "cloud", "purpose": "Host AI services and integrations", "date": "2024-11-18", "citation": {"url": "https://example.com/path/partners/azure", "quote": "Azure partnership supports scale and security."}},
+      {"partner": "OpenAI ecosystem", "type": "model", "purpose": "Model access for copilots", "date": "2025-02-14", "citation": {"url": "https://example.com/path/press/openai", "quote": "Access to leading generative models."}}
+    ],
+    "governance_and_policy": [
+      {"policy": "Responsible AI and security statement", "citation": {"url": "https://example.com/path/trust/ai", "quote": "We publish principles for responsible AI."}}
+    ],
+    "recent_milestones": [
+      {"event": "Autopilot GA for Studio and Assistant", "date": "2025-03-01", "citation": {"url": "https://example.com/path/press/autopilot-ga", "quote": "Autopilot reaches general availability."}}
+    ],
+    "customer_examples": [
+      {"client": "European insurer", "use_case": "Claims processing enhancement with genAI", "region": "Europe", "date": "2025-02-02", "citation": {"url": "https://example.com/path/case/insurer", "quote": "Insurer automates claims data entry with AI."}}
+    ],
+    "financial_mentions": [
+      {"context": "AI-related upsell in enterprise accounts", "amount": "not disclosed", "citation": {"url": "https://example.com/path/10q-q2-2025", "quote": "Customers adopt genAI features across suites."}}
+    ],
+    "unknowns_and_gaps": [
+      "Exact GPU capacity not disclosed",
+      "No AI revenue line item",
+      "Limited third-party dataset details"
+    ]
+  }
+]
